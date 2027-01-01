@@ -310,6 +310,44 @@ export const SERVICES: Service[] = [
       }
     ]
   }
+  ,
+  {
+    "slug": "data-backup-uae",
+    "keyword": "data backup for small business uae ransomware backup pdpl readiness",
+    "title": "Data Backup for Small Business in the UAE | Techsight Innovations",
+    "h1": "Data backup for small business in the UAE",
+    "description": "Data backup setup for UAE SMEs: 3-2-1 backups, immutable or offline copies, Microsoft 365 and server backup, and tested restores for ransomware and UAE PDPL readiness.",
+    "intro": "If ransomware, a failed disk or an accidental deletion hit your business tomorrow, could you restore email, accounts and customer files — and how long would it take? Techsight Innovations sets up tested data backup for UAE small businesses: three copies, two storage types, one off-site, plus an immutable or offline copy ransomware cannot delete. That also supports UAE Personal Data Protection Law (PDPL, Federal Decree-Law No. 45 of 2021) readiness, which expects appropriate security and the ability to restore access to personal data after an incident. Techsight provides the IT controls; it does not give legal advice.",
+    "points": [
+      "Backup audit: servers, laptops, Microsoft 365, accounting and customer data mapped first",
+      "3-2-1 setup with an immutable or offline copy, separate credentials and MFA",
+      "Microsoft 365 backup for mailboxes, OneDrive, SharePoint and Teams data",
+      "Scheduled restore tests, so recovery time is known before an incident, not guessed during one",
+      "Access review: least-privilege admin accounts and leavers removed promptly"
+    ],
+    "faqs": [
+      {
+        "q": "What is the 3-2-1 backup rule for a small business?",
+        "a": "Keep three copies of important data, on two different types of storage, with one copy off-site. Adding one immutable or offline copy protects against ransomware that tries to delete reachable backups first."
+      },
+      {
+        "q": "Does Microsoft 365 back up my data automatically?",
+        "a": "Microsoft 365 keeps the service running and offers recycle-bin and version history, but that is not a full backup with long retention and point-in-time restore for accidental deletion or ransomware. A separate Microsoft 365 backup closes that gap."
+      },
+      {
+        "q": "How does backup help with UAE PDPL readiness?",
+        "a": "The UAE PDPL (Federal Decree-Law No. 45 of 2021) expects appropriate technical measures and restoring access to personal data in good time after a failure. Tested, encrypted backups with controlled access are a practical IT control toward that. Techsight does the IT setup; confirm your legal obligations with your adviser."
+      },
+      {
+        "q": "How often should a small business test restores?",
+        "a": "Test a sample file restore monthly and a fuller restore at least quarterly, and time it. A backup job that reports success but has never been restored is unproven."
+      },
+      {
+        "q": "How does Techsight charge for backup setup?",
+        "a": "Start with a fixed-scope backup audit (100% upfront in January terms), then setup is quoted fixed before work begins, so you know the total in advance. Backup storage or software subscriptions are paid by you directly to the provider."
+      }
+    ]
+  }
 
 ]
 

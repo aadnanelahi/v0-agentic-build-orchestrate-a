@@ -15,6 +15,8 @@ Team: Shaikh (28 years IT infrastructure), Mohammed Elahi (cybersecurity analyst
 - [ERP software for scrap metal recycling businesses](https://www.techsightinnovation.com/scrap-metal-erp): ScrapOS is cloud ERP for scrap-metal and recycling businesses by Techsight Innovations: buying, weighbridge, inventory, sales and reporting in one system.
 - [Private, self-hosted PDF tools for business](https://www.techsightinnovation.com/pdfoffice): PDFOffice by Techsight Innovations: 20 free in-browser PDF tools with no upload, plus branded cloud and self-hosted business editions from AED 4,900.
 
+- [Data backup for small business in the UAE](https://www.techsightinnovation.com/data-backup-uae): 3-2-1 backup setup with immutable or offline copies, Microsoft 365 backup and tested restores for ransomware and UAE PDPL readiness. IT controls only, not legal advice.
+
 ## Products
 - [PDFOffice](https://pdfoffice.techsightinnovation.com): 20 free in-browser PDF tools, no upload, no sign-up, no watermark. Business: Branded Cloud AED 4,900 + AED 1,900/year; Self-Hosted AED 12,500 + AED 4,500/year.
 - ScrapOS: cloud ERP for scrap-metal and recycling businesses.
